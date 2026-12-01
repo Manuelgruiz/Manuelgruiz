@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=520&lines=Manuel+García+Ruiz;Full+Stack+%26+AI+Developer;From+a+blank+page+to+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=520&lines=Manuel+Garcia+Ruiz;Full+Stack+%26+AI+Developer;From+a+blank+page+to+production" alt="Typing SVG" />
 
 **Software Engineer · M.Sc. in Computer Engineering (UGR)**
 
@@ -42,7 +42,6 @@ Learning      Go
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Manuelgruiz&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" />
 <img src="https://streak-stats.demolab.com/?user=Manuelgruiz&theme=github-dark-blue&hide_border=true" height="165" />
 
 <br/><br/>
